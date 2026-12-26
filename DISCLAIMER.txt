@@ -1,0 +1,18 @@
+TIME EXPLORER - IMPORTANT: THIS IS AN EXPERIMENT
+
+Time Explorer is an experimental machine-learning project. Its neural networks teach themselves
+from a limited set of facts and observations about time, then try to find the rules behind them.
+What they report is what the networks learned, not a definitive or authoritative account of what
+science knows about time.
+
+- The results are approximations. They can be imprecise, incomplete or simply wrong, and they
+  depend on the data chosen, the network design and random chance in training.
+- Where a result agrees with established physics (for example relativity or the standard
+  cosmological model), that is a check on the method, not new confirmation of the physics.
+- Where a result disagrees with established physics, the most likely explanation is a limitation
+  of the method or the data, not a discovery. Any such finding would need independent checking.
+- The "cosmology without a model" figures, such as the age of the Universe, come from one small
+  experiment and are not new measurements.
+
+For anything important, use the peer-reviewed literature and established physics. The software is
+provided as is, without warranty of any kind (see the licence).

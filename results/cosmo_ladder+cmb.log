@@ -1,0 +1,15 @@
+[ladder+cmb] member 0: H0=72.12 n=1.496 age(nfit)=12.909 age(matter)=12.903 t_data=10.325 zt=0.62 chi2={'sn': 1454.0, 'cc': 13.0, 'bao': 13.6, 'cmb': 0.0, 'smooth': 0.8} (119s)
+[ladder+cmb] member 1: H0=73.32 n=1.492 age(nfit)=12.880 age(matter)=12.869 t_data=10.309 zt=0.66 chi2={'sn': 2923.7, 'cc': 24.9, 'bao': 20.3, 'cmb': 0.0, 'smooth': 3.9} (764s)
+[ladder+cmb] member 2: H0=71.18 n=1.494 age(nfit)=13.084 age(matter)=13.075 t_data=10.474 zt=0.61 chi2={'sn': 3176.5, 'cc': 25.6, 'bao': 32.6, 'cmb': 0.0, 'smooth': 1.0} (1605s)
+[ladder+cmb] member 3: H0=71.46 n=1.473 age(nfit)=12.856 age(matter)=12.812 t_data=10.309 zt=0.82 chi2={'sn': 3104.1, 'cc': 27.9, 'bao': 16.7, 'cmb': 0.0, 'smooth': 5.5} (1698s)
+[ladder+cmb] member 4: H0=72.70 n=1.505 age(nfit)=12.810 age(matter)=12.820 t_data=10.241 zt=0.61 chi2={'sn': 3196.3, 'cc': 15.6, 'bao': 20.0, 'cmb': 0.0, 'smooth': 1.1} (1743s)
+[ladder+cmb] member 5: H0=71.53 n=1.497 age(nfit)=13.061 age(matter)=13.057 t_data=10.427 zt=0.54 chi2={'sn': 3020.8, 'cc': 24.7, 'bao': 34.0, 'cmb': 0.0, 'smooth': 9.9} (1784s)
+[ladder+cmb] member 6: H0=72.24 n=1.514 age(nfit)=12.872 age(matter)=12.898 t_data=10.268 zt=0.68 chi2={'sn': 3022.2, 'cc': 25.1, 'bao': 25.5, 'cmb': 0.0, 'smooth': 2.4} (1824s)
+[ladder+cmb] member 7: H0=70.70 n=1.482 age(nfit)=13.105 age(matter)=13.076 t_data=10.503 zt=0.57 chi2={'sn': 3014.0, 'cc': 33.7, 'bao': 19.6, 'cmb': 0.0, 'smooth': 1.3} (1878s)
+[ladder+cmb] member 8: H0=70.49 n=1.481 age(nfit)=13.118 age(matter)=13.088 t_data=10.533 zt=0.80 chi2={'sn': 3187.9, 'cc': 24.0, 'bao': 32.4, 'cmb': 0.0, 'smooth': 42.4} (1918s)
+[ladder+cmb] member 9: H0=71.57 n=1.492 age(nfit)=13.162 age(matter)=13.151 t_data=10.536 zt=0.69 chi2={'sn': 2900.7, 'cc': 31.7, 'bao': 27.7, 'cmb': 0.0, 'smooth': 12.5} (1959s)
+time_explorer\cosmo_free.py:352: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at cpp:821.)
+  dl.update(chi2=chi_l, om=float(lc.om()))
+[ladder+cmb] LCDM: H0=72.64 Om=0.291 age=13.081 chi2={'sn': 1458.8276373211618, 'cc': 11.132567444223795, 'bao': 11.631707971036043, 'cmb': 0.03468737145193697}
+done in 1985s

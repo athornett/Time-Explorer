@@ -1,0 +1,15 @@
+Public data used by the cosmology experiment (cosmo_free.py)
+
+PantheonPlusSH0ES.dat, PantheonPlusSH0ES_STAT_SYS.cov
+  Pantheon+ Type Ia supernova compilation with statistical+systematic covariance.
+  Scolnic et al. 2022, ApJ 938, 113; Brout et al. 2022, ApJ 938, 110.
+  github.com/PantheonPlusSH0ES/DataRelease
+desi_dr2_bao_mean.txt, desi_dr2_bao_cov.txt
+  DESI DR2 baryon acoustic oscillation distances. DESI Collaboration 2025, arXiv:2503.14738.
+  github.com/CobayaSampler/bao_data
+HzTable_MM_BC03.dat
+  Cosmic-chronometer H(z) measurements (Moresco et al. 2012, 2015, 2016), BC03 stellar models.
+  gitlab.com/mmoresco/CCcovariance
+CMB acoustic angle 100*theta* = 1.04110 +/- 0.00031 (Planck 2018 VI, A&A 641, A6) is entered in the code.
+
+cosmo_free.py caches the covariance as PantheonPlusSH0ES_STAT_SYS_cov.npy on first run.

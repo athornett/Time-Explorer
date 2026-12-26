@@ -1,0 +1,15 @@
+[late+cmb] member 0: H0=66.93 n=1.495 age(nfit)=13.839 age(matter)=13.832 t_data=11.068 zt=0.61 chi2={'sn': 1386.0, 'cc': 6.2, 'bao': 14.3, 'cmb': 0.0, 'smooth': 0.7} (116s)
+[late+cmb] member 1: H0=66.59 n=1.486 age(nfit)=14.019 age(matter)=13.995 t_data=11.232 zt=0.60 chi2={'sn': 2928.7, 'cc': 29.3, 'bao': 27.4, 'cmb': 0.0, 'smooth': 2.7} (2096s)
+[late+cmb] member 2: H0=65.54 n=1.495 age(nfit)=14.284 age(matter)=14.277 t_data=11.423 zt=0.58 chi2={'sn': 3031.9, 'cc': 12.2, 'bao': 37.7, 'cmb': 0.0, 'smooth': 1.6} (2824s)
+[late+cmb] member 3: H0=67.39 n=1.477 age(nfit)=13.707 age(matter)=13.668 t_data=10.990 zt=0.83 chi2={'sn': 2935.6, 'cc': 25.5, 'bao': 19.3, 'cmb': 0.0, 'smooth': 6.9} (5218s)
+[late+cmb] member 4: H0=66.32 n=1.500 age(nfit)=14.100 age(matter)=14.103 t_data=11.268 zt=0.62 chi2={'sn': 2889.5, 'cc': 23.1, 'bao': 20.9, 'cmb': 0.0, 'smooth': 1.6} (5362s)
+[late+cmb] member 5: H0=67.33 n=1.502 age(nfit)=13.958 age(matter)=13.964 t_data=11.146 zt=0.61 chi2={'sn': 2992.0, 'cc': 16.0, 'bao': 31.6, 'cmb': 0.0, 'smooth': 13.2} (5418s)
+[late+cmb] member 6: H0=67.32 n=1.503 age(nfit)=13.802 age(matter)=13.810 t_data=11.016 zt=0.62 chi2={'sn': 3038.4, 'cc': 18.5, 'bao': 12.2, 'cmb': 0.0, 'smooth': 3.8} (5477s)
+[late+cmb] member 7: H0=70.75 n=1.504 age(nfit)=13.192 age(matter)=13.201 t_data=10.539 zt=0.62 chi2={'sn': 2990.2, 'cc': 14.0, 'bao': 29.1, 'cmb': 0.0, 'smooth': 0.9} (5535s)
+[late+cmb] member 8: H0=71.05 n=1.495 age(nfit)=13.178 age(matter)=13.170 t_data=10.551 zt=0.85 chi2={'sn': 2801.6, 'cc': 26.6, 'bao': 20.4, 'cmb': 0.0, 'smooth': 41.3} (5617s)
+[late+cmb] member 9: H0=67.13 n=1.482 age(nfit)=13.973 age(matter)=13.943 t_data=11.195 zt=0.69 chi2={'sn': 2891.7, 'cc': 10.3, 'bao': 33.5, 'cmb': 0.0, 'smooth': 13.3} (5676s)
+time_explorer\cosmo_free.py:352: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at cpp:821.)
+  dl.update(chi2=chi_l, om=float(lc.om()))
+[late+cmb] LCDM: H0=68.47 Om=0.292 age=13.861 chi2={'sn': 1391.5304046875676, 'cc': 6.373478795260125, 'bao': 10.84587599106382, 'cmb': 0.010181241408914344}
+done in 5710s

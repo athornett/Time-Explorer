@@ -1,0 +1,25 @@
+TIME EXPLORER - release v007 (2026-12-26)
+
+EXPERIMENTAL: the results come from self-teaching neural networks. They are approximations that can be
+wrong, not an authoritative account of what is known about time. Please read DISCLAIMER.txt.
+
+Versions are numbered in order (v001, v002, ...) with their release date; see CHANGELOG.md.
+The same version is shown in the report headers, in TimeExplorer.exe (title bar; file Properties > Details),
+in "TimeExplorerCLI.exe version"
+and in each Word file's properties. MANIFEST.txt lists a SHA-256 checksum for every file.
+
+program/    TimeExplorer.exe - Windows program (with a window and charts) running the trained models (C++).
+            Double-click to start. If SmartScreen warns (unsigned program): "More info" -> "Run anyway".
+            TimeExplorerCLI.exe - the same calculations from a command prompt. See program/README.txt;
+            program/screenshots shows every page.
+reports/    Time_Explorer_Cosmology_Without_A_Model.docx - age of the Universe without LCDM (follow-up experiment)
+            Time_Explorer_Findings_Report.docx, Time_Explorer_Knowledge_Base.docx - main study
+results/    all numerical results (JSON), logs and figures
+code/       Python source; README.md explains how to re-run everything; release.py makes the next version
+data_cosmo/ public observational data used (sources in DATA_SOURCES.txt)
+
+Cosmology headline (median of 10 networks, 16-84% range):
+  late-Universe data only : H0 66.4 (65.8-68.6); data fix only the last 11.2 Gyr; age 13.95 if early Universe matter-like
+  + CMB acoustic angle    : H0 67.2 (66.4-69.3); age 13.90 (13.42-14.06) Gyr; network learned n = 1.495 (matter = 1.5)
+  + Cepheid ladder        : H0 71.5 (70.9-72.5); age 12.98 (12.86-13.11) Gyr - the Hubble tension
+  Planck LCDM: 13.787 +/- 0.020 Gyr.  JADES-GS-z14-0 (z = 14.32): light travel 13.5 Gyr, now 34.1 Gly away.

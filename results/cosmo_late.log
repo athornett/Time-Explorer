@@ -1,0 +1,15 @@
+[late] member 0: H0=67.14 n=1.500 age(nfit)=13.793 age(matter)=13.795 t_data=11.059 zt=0.64 chi2={'sn': 1386.0, 'cc': 6.2, 'bao': 11.1, 'smooth': 0.7} (110s)
+[late] member 1: H0=66.56 n=1.500 age(nfit)=13.992 age(matter)=13.994 t_data=11.235 zt=0.62 chi2={'sn': 2928.6, 'cc': 29.5, 'bao': 26.4, 'smooth': 2.5} (2289s)
+[late] member 2: H0=65.05 n=1.500 age(nfit)=14.326 age(matter)=14.328 t_data=11.481 zt=0.62 chi2={'sn': 3031.4, 'cc': 12.1, 'bao': 35.6, 'smooth': 0.9} (2872s)
+[late] member 3: H0=65.91 n=1.500 age(nfit)=13.902 age(matter)=13.904 t_data=11.176 zt=0.88 chi2={'sn': 2935.5, 'cc': 25.5, 'bao': 16.3, 'smooth': 3.4} (4892s)
+[late] member 4: H0=65.69 n=1.500 age(nfit)=14.219 age(matter)=14.221 t_data=11.394 zt=0.70 chi2={'sn': 2889.0, 'cc': 23.7, 'bao': 11.9, 'smooth': 1.5} (5540s)
+[late] member 5: H0=66.31 n=1.500 age(nfit)=14.069 age(matter)=14.072 t_data=11.252 zt=0.62 chi2={'sn': 2991.5, 'cc': 15.8, 'bao': 27.6, 'smooth': 10.7} (5624s)
+[late] member 6: H0=66.88 n=1.500 age(nfit)=13.856 age(matter)=13.858 t_data=11.067 zt=0.66 chi2={'sn': 3038.5, 'cc': 19.1, 'bao': 9.5, 'smooth': 2.1} (5674s)
+[late] member 7: H0=70.25 n=1.500 age(nfit)=13.226 age(matter)=13.228 t_data=10.593 zt=0.69 chi2={'sn': 2989.6, 'cc': 14.4, 'bao': 20.5, 'smooth': 1.1} (5729s)
+[late] member 8: H0=69.79 n=1.500 age(nfit)=13.329 age(matter)=13.331 t_data=10.689 zt=0.80 chi2={'sn': 2794.6, 'cc': 23.3, 'bao': 10.2, 'smooth': 3.9} (5780s)
+[late] member 9: H0=66.21 n=1.500 age(nfit)=14.075 age(matter)=14.077 t_data=11.303 zt=0.71 chi2={'sn': 2888.0, 'cc': 9.8, 'bao': 26.0, 'smooth': 3.9} (5831s)
+time_explorer\cosmo_free.py:339: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at cpp:821.)
+  m = FreeExpansion(seed=i)
+[late] LCDM: H0=68.13 Om=0.303 age=13.788 chi2={'sn': 1389.0691980601473, 'cc': 6.258326417438859, 'bao': 10.794465593320997}
+done in 5868s

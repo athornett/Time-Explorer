@@ -1,0 +1,27 @@
+#include <winuser.h>
+#include <winver.h>
+#include "version.h"
+1 ICON "TimeExplorer.ico"
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "TimeExplorer.manifest"
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION TE_VERSION_NUM,0,0,0
+PRODUCTVERSION TE_VERSION_NUM,0,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "080904b0"
+    BEGIN
+      VALUE "FileDescription", "Time Explorer"
+      VALUE "ProductName", "Time Explorer"
+      VALUE "FileVersion", TE_VERSION
+      VALUE "ProductVersion", TE_VERSION
+      VALUE "OriginalFilename", "TimeExplorer.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0809, 1200
+  END
+END

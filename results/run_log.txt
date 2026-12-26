@@ -1,0 +1,124 @@
+TIME EXPLORER - self-learning networks on validated knowledge about time
+Knowledge base: 36 sourced facts, 11 learnable laws/datasets
+
+[free_fall] Gravitational free-fall (collapse) time  (status: theory-tested)
+    round 0:   48 experiments, normalised test error 2.52e-02
+    round 1:   96 experiments, normalised test error 7.88e-03
+    round 2:  144 experiments, normalised test error 4.26e-03
+    round 3:  192 experiments, normalised test error 7.13e-03
+    round 4:  240 experiments, normalised test error 5.41e-03
+    round 5:  288 experiments, normalised test error 2.91e-03
+    network exponents [-0.4993  1.4997] -> ['-1/2', '3/2']
+    RULE: t_ff = 2^-3/2 * pi * G^-1/2 * M^-1/2 r^3/2   (prefactor 1.11074, id err 1.7671201099966893e-05)
+
+[light_time] Light travel time  (status: measured)
+    round 0:   48 experiments, normalised test error 2.20e-03
+    round 1:   96 experiments, normalised test error 1.78e-03
+    round 2:  144 experiments, normalised test error 6.68e-04
+    round 3:  192 experiments, normalised test error 2.59e-03
+    round 4:  240 experiments, normalised test error 3.06e-03
+    round 5:  288 experiments, normalised test error 1.81e-03
+    network exponents [1.0001] -> ['1']
+    RULE: t_light = 1 * c^-1 * r   (prefactor 1.00001, id err 8.216933150007044e-06)
+
+[horizon_time] Black-hole horizon light-crossing time r_s/c  (status: theory-tested)
+    round 0:   48 experiments, normalised test error 3.76e-03
+    round 1:   96 experiments, normalised test error 6.36e-04
+    round 2:  144 experiments, normalised test error 1.04e-03
+    round 3:  192 experiments, normalised test error 1.43e-03
+    round 4:  240 experiments, normalised test error 2.30e-03
+    round 5:  288 experiments, normalised test error 1.32e-03
+    network exponents [1.] -> ['1']
+    RULE: t_s = 2 * G c^-3 * M   (prefactor 2, id err 1.1608670931195775e-06)
+
+[hawking] Hawking evaporation time  (status: theory-untested)
+    round 0:   48 experiments, normalised test error 1.75e-03
+    round 1:   96 experiments, normalised test error 9.80e-04
+    round 2:  144 experiments, normalised test error 1.05e-03
+    round 3:  192 experiments, normalised test error 2.26e-03
+    round 4:  240 experiments, normalised test error 1.84e-03
+    round 5:  288 experiments, normalised test error 2.03e-03
+    network exponents [2.9979] -> ['3']
+    RULE: t_evap = 2^10 * 5 * pi * G^2 c^-4 hbar^-1 * M^3   (prefactor 16084.9, id err 4.495721276809306e-06)
+
+[quantum_speed_limit] Quantum orthogonalisation time (simulated Schroedinger evolution)  (status: theory-tested)
+    round 0:   48 experiments, normalised test error 9.05e-04
+    round 1:   96 experiments, normalised test error 1.74e-03
+    round 2:  144 experiments, normalised test error 2.17e-03
+    round 3:  192 experiments, normalised test error 1.21e-03
+    round 4:  240 experiments, normalised test error 7.41e-04
+    round 5:  288 experiments, normalised test error 8.21e-04
+    network exponents [-1.] -> ['-1']
+    RULE: t_QSL = pi * hbar * Delta^-1   (prefactor 3.14159, id err 4.117817198334706e-12)
+
+[sn_time_dilation] Cosmological time dilation of supernova light curves  (status: theory-tested)
+    round 0:   48 experiments, normalised test error 1.69e-01
+    round 1:   96 experiments, normalised test error 1.65e-01
+    round 2:  144 experiments, normalised test error 1.62e-01
+    round 3:  192 experiments, normalised test error 1.54e-01
+    round 4:  240 experiments, normalised test error 1.54e-01
+    round 5:  288 experiments, normalised test error 1.52e-01
+    network exponents [0.9915] -> ['1']
+    RULE: stretch = 1 * (1+z)   (prefactor 0.994394, id err 0.005637364487070862)
+
+
+[kepler_real] Orbital periods from 17 real orbits (planets, moons, satellites)
+    network exponents [ 1.467  -0.5143] -> ['3/2', '-1/2'];  RULE: T = 2 * pi * a^3/2 GM^-1/2
+    anomaly: residual ~ alpha*ln(1+m/M); alpha = -0.383 (all), -0.745 (excluding Moon); two-body theory: -0.5
+    extrapolation to star S2 around Sgr A*: observed 16.05 yr, rule 16.14 yr, raw network 877 yr
+
+
+[clock_rate] How speed and gravity together change the rate of time
+    round 0:   48 experiments, normalised test error 1.12e-01
+    round 1:   96 experiments, normalised test error 4.12e-02
+    round 2:  144 experiments, normalised test error 2.09e-02
+    round 3:  192 experiments, normalised test error 2.93e-02
+    round 4:  240 experiments, normalised test error 3.95e-02
+    round 5:  288 experiments, normalised test error 3.56e-02
+    control run: same budget, random experiments instead of curiosity
+    round 0:   48 experiments, normalised test error 7.52e-02
+    round 1:   96 experiments, normalised test error 3.44e-02
+    round 2:  144 experiments, normalised test error 2.99e-02
+    round 3:  192 experiments, normalised test error 2.36e-02
+    round 4:  240 experiments, normalised test error 2.06e-02
+    round 5:  288 experiments, normalised test error 2.34e-02
+    discovered: rate^2 = +1.00000 -1.00000*b^2 -2.00002*phi  (R^2=0.9995361)
+    coefficients identified as: {1: +1, b^2: -1, phi: -2}
+    GPS prediction: 38.58 us/day gained (measured 38.6); factory frequency 10.22999999543 MHz (actual 10.22999999543)
+    33 cm optical-clock prediction 3.61e-17 (measured 4.1 +/- 1.6 e-17)
+    muon lifetime at gamma 29.327: 64.431 us (measured 64.419 +/- 0.058)
+
+
+[decay] Surviving fraction of 200,000 randomly decaying nuclei
+    round 0:   48 experiments, normalised test error 2.19e-02
+    round 1:   96 experiments, normalised test error 1.37e-02
+    round 2:  144 experiments, normalised test error 7.34e-03
+    round 3:  192 experiments, normalised test error 1.39e-02
+    discovered: ln N = +0.00092 -0.69126*x -0.00333*sqrt(x)  -> {'1': None, 'x': '-ln2', 'sqrt(x)': None}
+
+[cosmic_age] Age of a flat LCDM universe vs H0 and Omega_m
+    round 0:   48 experiments, normalised test error 2.12e-02
+    round 1:   96 experiments, normalised test error 1.59e-02
+    round 2:  144 experiments, normalised test error 1.45e-02
+    round 3:  192 experiments, normalised test error 1.16e-02
+    network: t0 ~ H0^-1.0011 * f(Omega_m)  ->  H0*t0 depends only on matter density
+    predicted age at Planck parameters: 13.815 Gyr (measured 13.787 +/- 0.02)
+
+[heart] Biological time: heartbeat period vs body mass (real data, empirical)
+    period ~ M^0.260 +/- 0.010  (quarter-power scaling predicts 0.25)
+
+[arrow] Can a network tell whether a movie of a jiggling bead runs forward?
+    network accuracy 0.770 (Bayes-optimal using work: 0.772)
+    learned log-odds = 0.946 * W/kT + -0.076   (Crooks/Feng-Crooks theory: 1.000 * W/kT + 0)
+    correlation between network's internal 'arrow' and dissipated work: 0.998
+
+
+
+[invariants] Searching for combinations of learned time-scales that never change
+    t_s * t_QSL = pi * t_P^2                                spread on new data 9.6e-05  quantum<->gravity
+    t_s^3 * t_evap^-1 = 2^-7 * 5^-1 * pi^-1 * t_P^2         spread on new data 2.9e-04  quantum<->gravity uses UNTESTED theory
+    t_evap * t_QSL^3 = 2^7 * 5 * pi^4 * t_P^4               spread on new data 1.0e-04  quantum<->gravity uses UNTESTED theory
+    t_ff^2 * t_light^-3 * t_s = 2^-2 * pi^2                 spread on new data 2.1e-03  
+    t_ff^2 * t_light^-3 * t_QSL^-1 = 2^-2 * pi * t_P^-2     spread on new data 1.9e-03  quantum<->gravity
+
+Total run time 365 s
